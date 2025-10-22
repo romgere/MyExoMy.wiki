@@ -12,9 +12,20 @@ Connect to the board :
 
 See [here for a list of some useful commands](https://www.waveshare.com/wiki/SIM7600E-H_4G_HAT#Common_AT_Command)
 
-## Enable/Disabled 4G connection
+## Configure 4G connection on Raspberry Pi
 
-Ensure you configured NDIS dial up & self starting: https://www.waveshare.com/wiki/NDIS_dial-up_and_self-starting
+Ensure you configured NDIS dial up & self starting:
+https://www.waveshare.com/wiki/NDIS_dial-up_and_self-starting
+
+Then, run the following : 
+```shell
+sudo mkdir -p /usr/share/udhcpc/
+sudo cp ~/SIM8200_for_RPI/Goonline/default.script /usr/share/udhcpc/
+```
+This will ensure connection can be restored when turning LTE on/off (otherwise, the "Goonline" program need to be re-run)
+
+
+## Enable/Disabled 4G connection
 
 Disabled connection (Set mode to "GSM only") :
 `AT+CNMP=13`
