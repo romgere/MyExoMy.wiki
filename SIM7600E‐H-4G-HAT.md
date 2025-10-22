@@ -16,8 +16,28 @@ See [here for a list of some useful commands](https://www.waveshare.com/wiki/SIM
 
 ## Configure 4G connection on Raspberry Pi
 
-Ensure you configured NDIS dial up & self starting:
+Ensure you configured NDIS dial up (Don't do the "self starting" part):
 https://www.waveshare.com/wiki/NDIS_dial-up_and_self-starting
+
+Configure the "" bin as service : 
+
+`sudo touch /etc/systemd/system/4g.service`
+
+Put the following content in the new file : 
+```
+[Unit]
+Description=4g connexion service (SIM7600E‐H Goonline/simcom-cm binary)
+[Service]
+PIDFile=/tmp/4g-service-99.pid
+Restart=always
+KillSignal=SIGQUIT
+ExecStart=/home/jmestres/SIM8200_for_RPI/Goonline/simcom-cm
+[Install]
+WantedBy=multi-user.target
+```
+
+Enable service : 
+`sudo systemctl enable 4g.service`
 
 Then, run the following : 
 ```shell
