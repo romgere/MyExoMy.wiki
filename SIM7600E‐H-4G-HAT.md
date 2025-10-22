@@ -19,8 +19,8 @@ Ensure you configured NDIS dial up & self starting: https://www.waveshare.com/wi
 Disabled connection (Set mode to "GSM only") :
 `AT+CNMP=13`
 
-Enable connection (Set mode to "automatic") :
-`AT+CNMP=2`
+Enable connection (Set mode to "LTE only") :
+`AT+CNMP=38`
 
 ## SSH Tunnel
 
