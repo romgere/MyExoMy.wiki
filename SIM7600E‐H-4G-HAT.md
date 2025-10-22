@@ -22,6 +22,9 @@ Disabled connection (Set mode to "GSM only") :
 Enable connection (Set mode to "LTE only") :
 `AT+CNMP=38`
 
+Check 4g connection :
+`ping -I wwan0 google.fr`
+
 ## SSH Tunnel
 
 Given 4g device does not have public IP address, we need a to establish an SSH tunnel in order to be able to reach our Rover end-points.
