@@ -7,6 +7,8 @@ https://www.waveshare.com/wiki/SIM7600E-H_4G_HAT
 Install `minicom` : 
 `sudo apt-get install minicom`
 
+(Note: to quit minicom do `CTRL+a` + `x`)
+
 Connect to the board :
 `minicom -D /dev/ttyS0`
 
