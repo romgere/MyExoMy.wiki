@@ -19,7 +19,7 @@ See [here for a list of some useful commands](https://www.waveshare.com/wiki/SIM
 Ensure you configured NDIS dial up (Don't do the "self starting" part):
 https://www.waveshare.com/wiki/NDIS_dial-up_and_self-starting
 
-Configure the "" bin as service : 
+Configure the "Goonline/simcom-cm" bin as service : 
 
 `sudo touch /etc/systemd/system/4g.service`
 
