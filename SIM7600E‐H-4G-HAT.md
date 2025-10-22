@@ -12,6 +12,15 @@ Connect to the board :
 
 See [here for a list of some useful commands](https://www.waveshare.com/wiki/SIM7600E-H_4G_HAT#Common_AT_Command)
 
+## Enable/Disabled 4G connection
+
+Ensure you configured NDIS dial up & self starting: https://www.waveshare.com/wiki/NDIS_dial-up_and_self-starting
+
+Disabled connection (Set mode to "GSM only") :
+`AT+CNMP=13`
+
+Enable connection (Set mode to "automatic") :
+`AT+CNMP=2`
 
 ## SSH Tunnel
 
