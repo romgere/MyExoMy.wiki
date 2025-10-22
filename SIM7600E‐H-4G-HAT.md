@@ -34,7 +34,12 @@ Enable connection (Set mode to "LTE only") :
 `AT+CNMP=38`
 
 Check 4g connection :
+
 `ping -I wwan0 google.fr`
+
+Or
+
+`AT+CEREG?`: `0,1` means LTE OK.
 
 ## SSH Tunnel
 
