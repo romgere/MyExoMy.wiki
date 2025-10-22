@@ -10,7 +10,7 @@ Install `minicom` :
 Connect to the board :
 `minicom -D /dev/ttyS0`
 
-See [here for a list of some useful commands](https://www.waveshare.com/wiki/SIM7600E-H_4G_HAT#Common_AT_Command]
+See [here for a list of some useful commands](https://www.waveshare.com/wiki/SIM7600E-H_4G_HAT#Common_AT_Command)
 
 
 ## SSH Tunnel
