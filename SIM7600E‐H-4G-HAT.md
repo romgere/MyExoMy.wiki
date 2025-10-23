@@ -18,6 +18,14 @@ See [here for a list of some useful commands](https://www.waveshare.com/wiki/SIM
 
 ## Configure 4G connection on Raspberry Pi
 
+First you need to set APN & switch to LTE (4G) mode : 
+```
+# Replace "sl2sfr" by your provider APN
+AT+CGDCONT=1,"IP","sl2sfr"
+# Set LTE mode
+AT+CNMP=38
+```
+
 ### ECM Mode
 
 ℹ️ This mode seems the easier to use, but by switching to this mode, there's no USB interface for AT or GPS (ex: `/dev/ttyUSB1` does not exist, where in RNDIS mode, it can be used to read GPS informations)
@@ -115,6 +123,32 @@ Free SSH Tunnel provider :
 - Run the following command `ssh romgere@srv.us -R 1:localhost:3000 -R 2:localhost:3001`
 - Rover end points can now be reach by using https://romgere.gh.srv.us/ ("main" api) and https://romgere--2.gh.srv.us/ (camera stream)
 
+## Get Mobile signal quality
+
+### With AT Command 
+[AT+CSQ?](https://m2msupport.net/m2msupport/atcsq-signal-quality/)
+
+`AT+CSQ`
+```
++CSQ: 31,99                                                                                              
+                                                                                                      
+OK
+```     
+
+### With `qmicli`
+Work only if SIM7600 mode is RNDIS ? 
+
+```bash
+sudo apt install libqmi-utils
+sudo qmicli -d /dev/cdc-wdm0 --nas-get-signal-info
+```
+
+```
+RSSI: '-63 dBm'
+RSRQ: '-11 dB'
+RSRP: '-95 dBm'
+SNR: '20.2 dB'
+```
 
 ## Mode
 
