@@ -171,3 +171,19 @@ This method must depend on the Linux system and is suitable for application scen
 ### AT command uses encapsulated TCP, MQTT, HTTP(S)
 
 This method is suitable for microprocessors with limited resources, such as MCU, or for application scenarios with a relatively small amount of data, such as uploading sensor data to servers, cloud platforms, etc. through http(s), MQTT. If the network application is not complicated and the amount of data is relatively small (such as transmitting sensor data to the server and receiving control commands from the server), the function can be quickly used by using AT commands. 
+
+
+### Change frequence
+
+SIM7600 default is :
+```
++CNBP: 0x0002000000400183,0x000007FFFFDF3FFF,0x000000000000003F
+```
+(result of `AT+CNBP?`)
+
+
+I personally update to :
+```
+AT+CNBP=0Xffffffff7FFFFFFF,0x000007FFFFDF3FFF,0x000000000000003F
+```
+It increase my connection speed from  \~20-25 MB/s to \~60 MB/s
