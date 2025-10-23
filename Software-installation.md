@@ -28,8 +28,8 @@ npm install yarn -g
 ```
 
 Verify node is correctly installed
-```shell
-$ node -v` should
+```sh
+$ node -v
 v20.19.1
 ```
 
