@@ -1,5 +1,6 @@
 ## Software
 
+- migrate to latest yarn (or pnpm?)
 - Add TUI action to configure SMS sender in rover conf
 - check if custom i2c-bus package is really needed ? (removing resolution does not seems to fail)
 - Add "inserse axe" (gyro, compas) settings & proximity sensor "map"
