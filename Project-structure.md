@@ -1,27 +1,39 @@
-## `packages/ControlCenter` folder (`@robot/control-center`)
+## Control Application
 
 Contains the web app used to control the ExoMy Robot
 
-## `packages/RoverApp` folder (`@robot/rover-app`)
+- folder: `packages/ControlCenter` 
+- package: (`@robot/control-center`)
+
+## Rover Application
 
 Robot software aims to be run on Rapsberry
 
-## `packages/Shared` folder (`@robot/shared`)
+- folder: `packages/RoverApp`
+- package: (`@robot/rover-app`)
+
+## Share code
 
 Package to share types/code from control app & Robot software
 
-## `Docker` folder
+- folder: `packages/Shared`
+- package: (`@robot/shared`)
 
-Contains the docker file & usefull stuff related to docker
 
-## `ElectricalDesign` foler
+## Electrical designs
 
 Contains Fritzing schema of the robot
 
-## `MechanicalDesign` folder
+- folder : `ElectricalDesign`
+
+## Mechanical designs
 
 Contains freecad file of the robot design
 
-## `Misc` folder
+- folder: `MechanicalDesign` 
+
+## Misc
 
 Various usefull stuff (personnal purchase list, freecad macro, ...)
+
+- folder: `Misc`
