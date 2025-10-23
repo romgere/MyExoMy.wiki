@@ -173,7 +173,7 @@ This method must depend on the Linux system and is suitable for application scen
 This method is suitable for microprocessors with limited resources, such as MCU, or for application scenarios with a relatively small amount of data, such as uploading sensor data to servers, cloud platforms, etc. through http(s), MQTT. If the network application is not complicated and the amount of data is relatively small (such as transmitting sensor data to the server and receiving control commands from the server), the function can be quickly used by using AT commands. 
 
 
-### Change frequence
+## Change frequence
 
 SIM7600 default is :
 ```
@@ -187,3 +187,61 @@ I personally update to :
 AT+CNBP=0Xffffffff7FFFFFFF,0x000007FFFFDF3FFF,0x000000000000003F
 ```
 It increase my connection speed from  \~20-25 MB/s to \~60 MB/s
+
+
+## GPS
+
+### AT Command 
+
+https://m2msupport.net/m2msupport/atcgpsinf-get-current-gps-location-info/
+
+Get GPS position :
+```
+AT+CGPS=1
+AT+CGPSINFO
+# to enable GPS by default on boot
+AT+CGPSAUTO=1
+```
+
+Response : 
+```
++CGPSINFO: 4829.295441,N,00210.804775,E,161025,094818.0,78.7,0.0,62.7           
+```
+
+Can be parse with "," as separator :
+
+1. Latitude
+2. Longitude
+3. Day
+4. Time
+5. Altitude
+6. Speed
+7. Navigation Angle
+
+### "Live" feed `/dev/ttyUSB1` ("NDIS" mode only?) : 
+
+```
+cat /dev/ttyUSB1
+```
+
+Prints GPS info continuously : 
+
+```
+$GPRMC,100955.00,A,4829.295161,N,00210.803611,E,0.0,214.9,161025,2.1,W,A,V*58
+# Or
+$GPGGA,102825.00,4829.298098,N,00210.804624,E,1,09,1.0,73.6,M,48.0,M,,*5C
+```
+
+- GPRMC format : https://docs.novatel.com/OEM7/Content/Logs/GPRMC.htm
+- GPGGA format: https://www.gpsworld.com/what-exactly-is-gps-nmea-data/
+
+Other format can be found... ([GNGNS](https://receiverhelp.trimble.com/alloy-gnss/en-us/NMEA-0183messages_GNS.html), ...)
+
+Great trame explanation (French) : https://si.blaisepascal.fr/1t_trame-gps-nmea/
+
+- GGA : pour GPS Fix et Date,
+- GLL : pour Positionnement Géographique Longitude – Latitude,
+- GSA : pour DOP et satellites actifs,
+- GSV : pour Satellites visibles,
+- VTG : pour Direction (cap) et vitesse de déplacement (en nœuds et km/h),
+- RMC : pour données minimales exploitables spécifiques.
