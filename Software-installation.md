@@ -5,20 +5,20 @@ Start from a fresh Raspberry installation (see ["Install an operating system"](h
 run `sudo raspi-config` & ensure Camera, SSH & I2C are enable.
 
 **Ensure OS is up to date**
-`apt-get update && sudo apt-get full-upgrade`
+`sudo apt-get update && sudo apt-get full-upgrade`
 
 **Install some basic tools**
 ```shell
-apt-get install nano wget curl 
+sudo apt-get install nano wget curl 
 
 # This is needed to build some npm deps
-apt-get install make g++
+sudo apt-get install make g++
 
 # install minicom (use to send AT command to SIM76000)
-apt-get install minicom
+sudo apt-get install minicom
 
 # install node
-curl -sL https://deb.nodesource.com/setup_20.x | bash -
+curl -sL https://deb.nodesource.com/setup_20.x | sudo -E bash -
 apt-get install nodejs -y
 npm install yarn -g
 ```
