@@ -76,6 +76,7 @@ This will ensure connection can be restored when turning LTE on/off (otherwise, 
 
 
 ## Enable/Disabled 4G connection
+⚠️ For some reason, switching to "GSM only" mode make the i2c port no longer working on the Raspberry 
 
 Disabled connection (Set mode to "GSM only") :
 `AT+CNMP=13`
@@ -90,6 +91,14 @@ Check 4g connection :
 Or
 
 `AT+CEREG?`: `0,1` means LTE OK.
+
+Alternative : 
+```
+# set GSM mode
+AT+COPS=0,1,"SFR",0
+# set LTE mode
+AT+COPS=0,1,"SFR",7
+```
 
 ## SSH Tunnel
 
