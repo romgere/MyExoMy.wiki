@@ -20,6 +20,8 @@ See [here for a list of some useful commands](https://www.waveshare.com/wiki/SIM
 
 ### ECM Mode
 
+ℹ️ This mode seems the easier to use, but by switching to this mode, there's no USB interface for AT or GPS (`/dev/ttyUSB1` does not exist, where in RNDIS mode, it can be used to read GPS informations)
+
 Switch to mode "ECM" USB mode ([see](https://timharbakon.com/sim7600x-4g-usb-modem-macos-configuration/#usb-mode-management)) : 
 `AT+CUSBPIDSWITCH=9018,1,1`
 
