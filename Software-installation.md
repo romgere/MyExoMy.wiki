@@ -16,12 +16,18 @@ sudo apt-get install make g++
 
 # install minicom (use to send AT command to SIM76000)
 sudo apt-get install minicom
+```
 
+**Install Node.js 20**
+
+```sh
 # install node
 curl -sL https://deb.nodesource.com/setup_20.x | sudo -E bash -
-apt-get install nodejs -y
+sudo apt-get install nodejs -y
 npm install yarn -g
 ```
+
+Verify node is correctly installed, running `node -v` should output "20"
 
 **get Source Code**
 
