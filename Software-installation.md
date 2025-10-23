@@ -8,7 +8,7 @@ run `sudo raspi-config` & ensure Camera, SSH & I2C are enable.
 `sudo apt-get update && sudo apt-get full-upgrade`
 
 **Install some basic tools**
-```shell
+```bash
 sudo apt-get install nano wget curl 
 
 # This is needed to build some npm deps
@@ -20,7 +20,7 @@ sudo apt-get install minicom
 
 **Install Node.js 20**
 
-```sh
+```bash
 # install node
 curl -sL https://deb.nodesource.com/setup_20.x | sudo -E bash -
 sudo apt-get install nodejs -y
@@ -28,14 +28,14 @@ npm install yarn -g
 ```
 
 Verify node is correctly installed
-```sh
+```bash
 $ node -v
 v20.19.1
 ```
 
 **get Source Code**
 
-```sh
+```bash
 cd ~
 git clone https://github.com/romgere/MyExoMy.git
 ```
@@ -45,7 +45,7 @@ git clone https://github.com/romgere/MyExoMy.git
 
 Edit source files from raspberry directly on your computeur :
 
-```sh
+```bash
 apt-get install sshfs
 cd
 mkdir pi_home
