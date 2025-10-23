@@ -33,6 +33,12 @@ $ node -v
 v20.19.1
 ```
 
+**Install & enable corepack**
+```bash
+npm install -g corepack
+corepack enable
+```
+
 **get Source Code**
 
 ```bash
@@ -40,6 +46,12 @@ cd ~
 git clone https://github.com/romgere/MyExoMy.git
 ```
 
+**Install project dependencies**
+```bash
+cd ~/MyExoMy/
+corepack install
+yarn install
+```
 
 ### Tips
 
