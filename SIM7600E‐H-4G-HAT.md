@@ -17,6 +17,30 @@ See [here for a list of some useful commands](https://www.waveshare.com/wiki/SIM
 
 ## Configure 4G connection on Raspberry Pi
 
+### ECM Mode
+
+Switch to mode "ECM" USB mode ([see](https://timharbakon.com/sim7600x-4g-usb-modem-macos-configuration/#usb-mode-management)) : 
+`AT+CUSBPIDSWITCH=9018,1,1`
+
+Wait for the SIM7600 to reboot.
+
+Ensure there's an "usb0" device : 
+`ifconfig -a`
+<img width="800" height="585" alt="image" src="https://github.com/user-attachments/assets/37db304d-6eba-415b-9ff1-02c4e830bd8a" />
+
+Run the following commands :
+```
+sudo dhclient -v usb0
+sudo route add -net 0.0.0.0 usb0
+```
+_(You can add those commands to `/etc/rc.local` file to make the connection boot at Raspberry startup)_
+
+Test the connection :
+`ping -I usb0 google.fr`
+
+
+### RNDIS mode
+
 Ensure you configured NDIS dial up (Don't do the "self starting" part):
 https://www.waveshare.com/wiki/NDIS_dial-up_and_self-starting
 
