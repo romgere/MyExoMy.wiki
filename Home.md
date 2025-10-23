@@ -10,7 +10,7 @@ cd ~/MyExoMy/
 yarn start
 ```
 
-Stop by pressing `CTRL+c`.
+Stop by pressing `CTRL+c`
 
 ## Start the control center
 
