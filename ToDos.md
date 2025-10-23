@@ -1,0 +1,22 @@
+## Software
+
+- Add TUI action to configure SMS sender in rover conf
+- check if custom i2c-bus package is really needed ? (removing resolution does not seems to fail)
+- Add "inserse axe" (gyro, compas) settings & proximity sensor "map"
+- Add sound alertes in UI ?
+- Hard/Soft Iron calibration script (https://gist.github.com/srlm-io/fafee8feed8bd5661266#file-hardironcalibration-ino)
+- Improve logger & make critical logs available in UI
+- Secure rover connection
+- handle 4G hat & init SMS.
+- Refactor asset loading (leaflet & shoelace)
+- Update Ember app to latest Ember version (& use vite ?)
+
+## Hardware
+
+- Convert mast to a 2D moving camera holder
+
+## Various
+
+- Add some picture/screenshots of rover, UI & TUI in readme
+- Export some list & link to used component (battery, 4g hat, sensor) & ensure other can build the rover
+- plug arduino to raspberry with I2C & start with sending LiPO battery voltage ?
