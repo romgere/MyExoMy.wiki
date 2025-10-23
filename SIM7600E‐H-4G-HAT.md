@@ -16,6 +16,22 @@ Connect to the board :
 
 See [here for a list of some useful commands](https://www.waveshare.com/wiki/SIM7600E-H_4G_HAT#Common_AT_Command)
 
+## Send / Receive SMS
+
+```
+// Set SMS center (SFR) (already set, by phone maybe ?)
+AT+CSCA="+33609001390"
+
+// Set the SMS mode to TEXT;
+AT+CMGF=1
+
+// Set recipient
+AT+CMGS="+33699598039"
+> Message + "1A" (is the key value of "CTRL+Z") to send
+```
+
+How to read & delete SMS : https://www.diafaan.com/sms-tutorials/gsm-modem-tutorial/at-cmgl-text-mode/
+
 ## Configure 4G connection on Raspberry Pi
 
 First you need to set APN & switch to LTE (4G) mode : 
