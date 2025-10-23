@@ -27,7 +27,11 @@ sudo apt-get install nodejs -y
 npm install yarn -g
 ```
 
-Verify node is correctly installed, running `node -v` should output "20"
+Verify node is correctly installed
+```shell
+$ node -v` should
+v20.19.1
+```
 
 **get Source Code**
 
