@@ -1,6 +1,7 @@
 Various resources about SIM7600E-H 4G HAT.
 
 https://www.waveshare.com/wiki/SIM7600E-H_4G_HAT
+
 https://timharbakon.com/sim7600x-4g-usb-modem-macos-configuration/
 
 ## Send AT command
