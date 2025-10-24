@@ -4,6 +4,7 @@
 - [x] handle 4G hat & init SMS.
 - [x] check if custom i2c-bus package is really needed ? => it is!
 - [x] create a service to handle SSH tunel start/stop
+- [ ] Deploy control app to mestres.fr sub domain
 - [ ] Add TUI action to configure SMS sender in rover conf (& other "string" like value, need first to find a way to rener a text input in TUI)
 - [ ] Add a command to disable/enable Wifi interface
 - [ ] Allow ssh connexion through tunnel ?
