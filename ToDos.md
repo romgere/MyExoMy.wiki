@@ -7,6 +7,7 @@
 - [ ] Add "inserse axe" (gyro, compas) settings & proximity sensor "map"
 - [ ] Add sound alertes in UI ?
 - [ ] Hard/Soft Iron calibration script (https://gist.github.com/srlm-io/fafee8feed8bd5661266#file-hardironcalibration-ino)
+- [ ] Make some service more resiliant (allow sensor service to work if one or more sensors are not detected/not working) 
 - [ ] Improve logger 
   - Write log to file
   - Add some color ?
