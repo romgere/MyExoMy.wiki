@@ -1,4 +1,4 @@
-Start from a fresh Raspberry installation (see ["Install an operating system"](https://www.raspberrypi.com/documentation/computers/getting-started.html#installing-the-operating-system).
+Start from a fresh Raspberry installation (see ["Install an operating system"](https://www.raspberrypi.com/documentation/computers/getting-started.html#installing-the-operating-system)).
 
 
 **Enable Camera, SSH and I2C**
@@ -53,7 +53,38 @@ corepack install
 yarn install
 ```
 
-### Tips
+## Install Rover App as service (auto-start)
+
+Create `touch /etc/systemd/system/rover.service` file with following content : 
+
+```
+[Unit]
+Description=MyExoMy - Rover application service
+[Service]
+PIDFile=/tmp/rover_app-99.pid
+User=[your usernam]
+Group=[your group]
+Restart=always
+KillSignal=SIGQUIT
+WorkingDirectory=/home/jmestres/MyExoMy/packages/RoverApp/
+ExecStart=yarn start
+[Install]
+WantedBy=multi-user.target
+```
+
+That's it !
+
+Now your can :
+- Start your rover: `sudo service rover start`
+- Stop your rover: `sudo service rover stop`
+- enable auto start: `sudo systemctl enable rover.service`
+- enable auto start: `sudo systemctl disable rover.service`
+
+Get service logs :
+- `sudo journalctl -u rover.service`
+- `sudo journalctl -fu roverservice` (for real time log "follow")
+
+## Tips
 
 Edit source files from raspberry directly on your computeur :
 
