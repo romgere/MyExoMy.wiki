@@ -55,7 +55,7 @@ yarn install
 
 ## Install Rover App as service (auto-start)
 
-Create `touch /etc/systemd/system/rover.service` file with following content : 
+Create `/etc/systemd/system/rover.service` file with following content : 
 
 ```
 [Unit]
