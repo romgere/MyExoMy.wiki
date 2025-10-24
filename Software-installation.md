@@ -84,6 +84,8 @@ Get service logs :
 - `sudo journalctl -u rover.service`
 - `sudo journalctl -fu rover.service` (for real time log "follow")
 
+ℹ️ If you're making update to the `rover.service` you'll need to run `sudo systemctl daemon-reload` to reload the new file.
+
 ## Tips
 
 Edit source files from raspberry directly on your computeur :
