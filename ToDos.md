@@ -6,6 +6,7 @@
 - [x] create a service to handle SSH tunel start/stop
 - [ ] Add TUI action to configure SMS sender in rover conf (& other "string" like value, need first to find a way to rener a text input in TUI)
 - [ ] Add a command to disable/enable Wifi interface
+- [ ] Allow ssh connexion through tunnel ?
 - [ ] Add "inserse axe" (gyro, compas) settings & proximity sensor "map"
 - [ ] Add sound alertes in UI ?
 - [ ] Hard/Soft Iron calibration script (https://gist.github.com/srlm-io/fafee8feed8bd5661266#file-hardironcalibration-ino)
