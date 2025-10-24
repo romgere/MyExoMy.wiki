@@ -82,7 +82,7 @@ Now your can :
 
 Get service logs :
 - `sudo journalctl -u rover.service`
-- `sudo journalctl -fu roverservice` (for real time log "follow")
+- `sudo journalctl -fu rover.service` (for real time log "follow")
 
 ## Tips
 
