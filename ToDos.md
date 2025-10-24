@@ -1,8 +1,9 @@
 ## Software
 
 - [x] migrate to latest yarn (or pnpm?)
-- [ ] Add TUI action to configure SMS sender in rover conf
+- [x] handle 4G hat & init SMS.
 - [x] check if custom i2c-bus package is really needed ? => it is!
+- [ ] Add TUI action to configure SMS sender in rover conf (& other "string" like value, need first to find a way to rener a text input in TUI)
 - [ ] Add "inserse axe" (gyro, compas) settings & proximity sensor "map"
 - [ ] Add sound alertes in UI ?
 - [ ] Hard/Soft Iron calibration script (https://gist.github.com/srlm-io/fafee8feed8bd5661266#file-hardironcalibration-ino)
@@ -12,7 +13,6 @@
   - make critical logs available in UI
 - [ ] Store GPS trace (& add some command to start/stop the recording)
 - [ ] Secure rover connection (OTP code via SMS ?)
-- [x] handle 4G hat & init SMS.
 - [ ] create a service to handle SSH tunel start/stop
 - [ ] Refactor asset loading (leaflet & shoelace)
 - [ ] Update Ember app to latest Ember version (& use vite ?)
