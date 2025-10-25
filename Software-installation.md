@@ -14,8 +14,8 @@ sudo apt-get install nano wget curl
 # This is needed to build some npm deps
 sudo apt-get install make g++
 
-# install minicom (use to send AT command to SIM76000)
-sudo apt-get install minicom
+# install minicom & cu (use to send AT command to SIM76000)
+sudo apt-get install minicom cu
 ```
 
 **Install Node.js 20**
