@@ -8,6 +8,9 @@
 - [ ] Add TUI action to configure SMS sender in rover conf (& other "string" like value, need first to find a way to rener a text input in TUI)
 - [ ] Add a command to disable/enable Wifi interface
 - [ ] Allow ssh connexion through tunnel ?
+- [ ] Improve camera settings
+  - Allow read current settings then show as default in UI
+  - Allow make changes persistent
 - [ ] Add "inserse axe" (gyro, compas) settings & proximity sensor "map"
 - [ ] Add sound alertes in UI ?
 - [ ] Hard/Soft Iron calibration script (https://gist.github.com/srlm-io/fafee8feed8bd5661266#file-hardironcalibration-ino)
