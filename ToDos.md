@@ -5,9 +5,10 @@
 - [x] check if custom i2c-bus package is really needed ? => it is!
 - [x] create a service to handle SSH tunel start/stop
 - [x] Add TUI action to configure SMS sender & SSH settings in rover conf 
-- [ ] Deploy control app to mestres.fr sub domain
-- [ ] Add a command to disable/enable Wifi interface
+- [x] Deploy control app to mestres.fr sub domain
+- [x] Add a command to disable/enable Wifi interface
 - [ ] Allow ssh connexion through tunnel ?
+- [ ] Document available SMS command on Wiki
 - [ ] Improve camera settings
   - Allow read current settings then show as default in UI
   - Allow make changes persistent
