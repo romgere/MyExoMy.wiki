@@ -16,8 +16,6 @@ Stop by pressing `CTRL+c`
 
 ### On the rover
 
-Ensure you go through [Software Installation](https://github.com/romgere/MyExoMy/wiki/Software-installation/) first.
-
 Connect to the rover through ssh & run :
 ```bash
 cd ~/MyExoMy/packages/ControlCenter
