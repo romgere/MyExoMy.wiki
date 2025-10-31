@@ -40,3 +40,12 @@ dtoverlay=imx219
 - I1 Legacy Camera
 
 Restart
+
+
+## /boot/config.txt
+
+```
+dtparam=i2c_arm=on
+gpu_mem=128
+enable_uart=1
+```
