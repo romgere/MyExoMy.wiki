@@ -45,7 +45,12 @@ Restart
 ## /boot/config.txt
 
 ```
+start_x=1
+
+[all]
+#dtoverlay=vc4-kms-v3d
 dtparam=i2c_arm=on
 gpu_mem=128
 enable_uart=1
+
 ```
