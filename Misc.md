@@ -60,4 +60,6 @@ dtparam=i2c_arm=on
 gpu_mem=128
 enable_uart=1
 
+camera_auto_detect=0
+dtoverlay=imx219
 ```
