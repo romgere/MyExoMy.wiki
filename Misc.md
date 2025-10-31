@@ -41,13 +41,15 @@ dtoverlay=imx219
 
 Restart
 
-## Test
+### Test
 
 `vcgencmd get_camera`  should return : 
 
 ```
 supported=1 detected=1, libcamera interfaces=0
 ```
+
+Run `sudo libcamera-hello -t 0`  to ensure camera is correctly configured (should see some fps, CTRL+C to quit)
 
 ## /boot/config.txt
 
