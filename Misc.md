@@ -21,3 +21,22 @@ Then restart wifi :
 sudo systemctl restart wpa_supplicant.service
 sudo systemctl restart dhcpcd.service
 ```
+
+## IMX219-160IR Camera
+
+### Software Configuration
+
+`sudo nano /boot/config.txt`
+
+Add following lines at the end of the file : 
+```
+camera_auto_detect=0
+dtoverlay=imx219
+```
+
+### Enable legacy camera API
+`sudo raspi-config`
+- 3 Interface Config
+- I1 Legacy Camera
+
+Restart
