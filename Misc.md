@@ -41,6 +41,13 @@ dtoverlay=imx219
 
 Restart
 
+## Test
+
+`vcgencmd get_camera`  should return : 
+
+```
+supported=1 detected=1, libcamera interfaces=0
+```
 
 ## /boot/config.txt
 
