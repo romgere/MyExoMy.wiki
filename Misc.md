@@ -64,4 +64,7 @@ enable_uart=1
 
 camera_auto_detect=0
 dtoverlay=imx219
+
+# Allow connecting 4G hat to USB-C
+otg_mode=1
 ```
