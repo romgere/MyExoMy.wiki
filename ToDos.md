@@ -7,7 +7,9 @@
 - [x] Add TUI action to configure SMS sender & SSH settings in rover conf 
 - [x] Deploy control app to mestres.fr sub domain
 - [x] Add a command to disable/enable Wifi interface
+- [x] Add Voltage/Current sensor to monitor battery
 - [ ] get rid of `pi-camera-connect` as it uses legacy camera & prevent from using recent camera ([IMX219-160IR](https://github.com/romgere/MyExoMy/wiki/Misc#imx219-160ir-camera)) (maybe https://github.com/MatAtBread/pi-camera-native ?)
+
 - [ ] Allow ssh connexion through tunnel ?
 - [ ] Document available SMS command on Wiki
 - [ ] Improve camera settings
