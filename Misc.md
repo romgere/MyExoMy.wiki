@@ -68,3 +68,14 @@ dtoverlay=imx219
 # Allow connecting 4G hat to USB-C
 otg_mode=1
 ```
+
+## Use Control Center on Steam deck (or bazitte OS)
+
+By default, browser can't access the built-in controller. Run the following command : 
+```
+flatpak --user override --filesystem=/run/udev:ro <package>
+```
+
+`<package>` being the browsers package (e.g. `org.chromium.Chromium`, `com.microsoft.Edge` or `org.mozilla.firefox` )
+
+Open the Control Center in your browser, enjoy 🚀 ! 
