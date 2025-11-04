@@ -15,7 +15,7 @@
 - [ ] Improve camera settings
   - Allow read current settings then show as default in UI
   - Allow make changes persistent
-- [ ] Add "inserse axe" (gyro, compas) settings & proximity sensor "map"
+- [ ] Add "inserse axe" (gyro, compas) settings & proximity sensor "map" + config script
 - [ ] Add sound alertes in UI ?
 - [ ] Hard/Soft Iron calibration script (https://gist.github.com/srlm-io/fafee8feed8bd5661266#file-hardironcalibration-ino)
 - [ ] Make some service more resiliant (allow sensor service to work if one or more sensors are not detected/not working) 
