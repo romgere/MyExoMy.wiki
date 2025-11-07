@@ -34,12 +34,22 @@ camera_auto_detect=0
 dtoverlay=imx219
 ```
 
-### Enable legacy camera API
-`sudo raspi-config`
-- 3 Interface Config
-- I1 Legacy Camera
+## Tuning File
 
-Restart
+If the output image of the camera is not ideal after using the default tuning file, the user can adjust the image by calling the custom tuning file : 
+
+`--tuning-file /usr/share/libcamera/ipa/rpi/vc4/imx219_noir.json`
+
+In the rover config add `additionnalArgs` into `camera` : 
+
+```json
+{
+  "camera": {
+    "additionnalArgs": ["--tuning-file", "/usr/share/libcamera/ipa/rpi/vc4/imx219_noir.json"]
+  },
+}
+```
+
 
 ### Test
 
@@ -54,13 +64,12 @@ Run `sudo libcamera-hello -t 0`  to ensure camera is correctly configured (shoul
 ## /boot/config.txt
 
 ```
-start_x=1
-
 [all]
-#dtoverlay=vc4-kms-v3d
+dtoverlay=vc4-kms-v3d
 dtparam=i2c_arm=on
 gpu_mem=128
 enable_uart=1
+
 
 camera_auto_detect=0
 dtoverlay=imx219
