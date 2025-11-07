@@ -22,7 +22,9 @@ sudo systemctl restart wpa_supplicant.service
 sudo systemctl restart dhcpcd.service
 ```
 
-## IMX219-160IR Camera
+## IMX219-160 IR CUT Camera
+
+https://www.waveshare.com/wiki/IMX219-160_IR-CUT_Camera
 
 ### Software Configuration
 
