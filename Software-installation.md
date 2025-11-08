@@ -53,6 +53,12 @@ corepack install
 yarn install
 ```
 
+**Make sure pigpiod service is enable**
+
+```bash
+sudo systemctl enable pigpiod.service
+```
+
 ## Install Rover App as service (auto-start)
 
 Create `/etc/systemd/system/rover.service` file with following content : 
